@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamus Kosakata Olahraga Bahasa Jepang</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f7f9fc;
+            color: #333;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: linear-gradient(135deg, #ff4b5c, #ff6b6b);
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin-bottom: 10px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #e0e0e0;
+        }
+        .card-content {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .japanese-text {
+            margin-bottom: 15px;
+        }
+        .kanji {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1a1a1a;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .kana {
+            font-size: 16px;
+            color: #666;
+            display: block;
+        }
+        .meaning {
+            font-size: 18px;
+            color: #ff4b5c;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        .audio-btn {
+            background-color: #2f3640;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            font-size: 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            transition: background-color 0.2s;
+        }
+        .audio-btn:hover {
+            background-color: #40739e;
+        }
+        .badge {
+            display: inline-block;
+            padding: 2px 6px;
+            font-size: 11px;
+            font-weight: bold;
+            border-radius: 4px;
+            margin-left: 5px;
+            vertical-align: middle;
+        }
+        .badge-katakana { background-color: #e1b12c; color: white; }
+        .badge-hiragana { background-color: #4cd137; color: white; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>スポーツの単語 (Kosakata Olahraga)</h1>
+        <p>Belajar nama-nama olahraga dalam Bahasa Jepang lengkap dengan audio pelafalan asli</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Olahraga 1: Sepak Bola -->
+        <div class="card">
+            <img src="https://akcdn.detik.net.id/community/media/visual/2025/06/08/timnas-jepang-1749329900442_169.jpeg?w=1200" alt="Sepak Bola" class="card-image">
+            <div class="card-content">
+                <div class="japanese-text">
+                    <span class="kanji">サッカー</span>
+                    <span class="kana">Sakka <span class="badge badge-katakana">Katakana</span></span>
+                </div>
+                <div class="meaning">Sepak Bola</div>
+                <button class="audio-btn" onclick="playAudio('サッカー')">🔊 Putar Suara</button>
+            </div>
+        </div>
+
+        <!-- Olahraga 2: Berkuda -->
+        <div class="card">
+            <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRmrUo3eVRnBheoPLLoJzQ3esHsGALmOXUy5YE-K1yf1j4KfzNoJC_uEKCy3aWDgtOUvU7c5e2nujsj9ek" alt="Berkuda" class="card-image">
+            <div class="card-content">
+                <div class="japanese-text">
+                    <span class="kanji">馬術 / 乗馬</span>
+                    <span class="kana">ばじゅつ / じょうば (Bajutsu / Jouba) <span class="badge badge-hiragana">Kanji + Hiragana</span></span>
+                </div>
+                <div class="meaning">Berkuda / Naik Kuda</div>
+                <button class="audio-btn" onclick="playAudio('馬術')">🔊 Putar Suara</button>
+            </div>
+        </div>
+
+        <!-- Olahraga 3: Bulu Tangkis -->
+        <div class="card">
+            <img src="https://awsimages.detik.net.id/visual/2021/07/26/yuta-watanabe-atlet-bulutangkis-asal-japan-apmarkus-schreiber_169.jpeg?w=650&q=80" alt="Bulu Tangkis" class="card-image">
+            <div class="card-content">
+                <div class="japanese-text">
+                    <span class="kanji">バドミントン</span>
+                    <span class="kana">Badominton <span class="badge badge-katakana">Katakana</span></span>
+                </div>
+                <div class="meaning">Bulu Tangkis (Badminton)</div>
+                <button class="audio-btn" onclick="playAudio('バドミントン')">🔊 Putar Suara</button>
+            </div>
+        </div>
+
+        <!-- Olahraga 4: Renang -->
+        <div class="card">
+            <img src="https://resources.matcha-jp.com/old_thumbnails/720x2000/2668.webp" alt="Renang" class="card-image">
+            <div class="card-content">
+                <div class="japanese-text">
+                    <span class="kanji">水泳</span>
+                    <span class="kana">すいえい (Suiei) <span class="badge badge-hiragana">Kanji + Hiragana</span></span>
+                </div>
+                <div class="meaning">Renang</div>
+                <button class="audio-btn" onclick="playAudio('水泳')">🔊 Putar Suara</button>
+            </div>
+        </div>
+
+        <!-- Olahraga 5: Karate -->
+        <div class="card">
+            <img src="https://cdn.britannica.com/07/145407-050-8DBD77E9/belts.jpg" alt="Karate" class="card-image">
+            <div class="card-content">
+                <div class="japanese-text">
+                    <span class="kanji">空手</span>
+                    <span class="kana">からて (Karate) <span class="badge badge-hiragana">Kanji + Hiragana</span></span>
+                </div>
+                <div class="meaning">Karate</div>
+                <button class="audio-btn" onclick="playAudio('空手')">🔊 Putar Suara</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Fungsi menggunakan Web Speech API untuk menyuarakan teks Jepang
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'ja-JP'; // Set bahasa ke Jepang asli
+                utterance.rate = 0.8;    // Kecepatan suara agar mudah dipelajari (normal = 1)
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert("Maaf, browser Anda tidak mendukung fitur suara.");
+            }
+        }
+    </script>
+</body>
+          </html>
